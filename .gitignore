@@ -1,0 +1,27 @@
+# Entorno virtual
+.venv/
+env/
+venv/
+ENV/
+
+# Secretos (MUY IMPORTANTE)
+.env
+*.pem
+
+# Datos generados y caché
+data/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
